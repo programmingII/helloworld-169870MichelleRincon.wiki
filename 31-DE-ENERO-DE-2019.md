@@ -2,8 +2,6 @@
 ## Java plataforma independiente
 ## JAR
 ## Sistemas embebidos
-## Reestudiar ciclos, sintaxis, variables, arreglos, 
-## Revisar estructura
 ## Package
 ## Variables
 ## Modularidad
